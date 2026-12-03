@@ -271,7 +271,12 @@ Non trattarli come clienti in controlli, prove e statistiche. Locali reali che u
   Prima newsletter inviata il 23/10/2026 da Resend Broadcasts (saluto `{{{FIRST_NAME|a tutto lo staff}}}`, reply-to
   `help@gofoodmenu.it`) ai clienti paganti. Novità già annunciate: menu come app (PWA), risposte alle recensioni Google,
   menu più veloce e foto ottimizzate, Design Studio con due stili e avvisi di leggibilità, QR in alta risoluzione,
-  anteprima dei link condivisi, salvataggi più sicuri. La prossima riparte dalle novità successive.
+  anteprima dei link condivisi, salvataggi più sicuri.
+  Seconda newsletter (`2026-12.html`, invio previsto lunedì 7/12/2026): prezzo all'etto o al kg, menu "Solo testo" nel
+  Design Studio, filtro senza glutine prudente (allergeni non indicati), importazione AI con le categorie, pagina Piatti
+  più veloce e PDF al clic, tolleranza sui rinnovi non riusciti. Lasciati fuori apposta: menu tradotti e pagina
+  Traduzioni (si attivano da `/admin`), scheda `/info` (in prova), menu su misura di Sunset, onboarding, disdetta.
+  La prossima riparte dalle novità successive.
   **Periodicità (decisa il 23/10/2026)**: una al mese, il **primo lunedì del mese verso le 10** (molti locali chiudono
   il lunedì; il venerdì è giorno di lavoro pieno). Racconta le novità del mese appena chiuso. Novembre 2026 saltato
   (troppo vicino alla prima): la seconda è lunedì 7/12/2026. Se nel mese non c'è niente di utile al ristoratore, si salta.
